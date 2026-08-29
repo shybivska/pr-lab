@@ -1,0 +1,8 @@
+name: Lab 4 Workflow
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run a simple script
+        run: echo "Hello from GitHub Actions!"
