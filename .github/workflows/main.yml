@@ -6,3 +6,5 @@ jobs:
     steps:
       - name: Run a simple script
         run: echo "Hello from GitHub Actions!"
+        - name: Break it
+        run: exit 1-
